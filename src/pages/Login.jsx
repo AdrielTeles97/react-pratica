@@ -1,16 +1,37 @@
-import { useState } from "react"
+import { useContext, useState } from "react"
 import styles from "./Login.module.css"
+import { useNavigate } from "react-router-dom"
+import { UserContext } from "../context/UserContext"
+
+const users = [
+    { 
+        id: "1",
+        username: "Adriel Teles",
+        email: "adrielt00@yahoo.com.br",
+        password: "123456"
+    }
+]
 
 export const Login = () => {
     const [email, setEmail] = useState("")
     const [password, setPassword] = useState("")
+    const [error, setError] = useState("")
+    const navigate = useNavigate()
+    const { login } = useContext(UserContext)
 
     function handleSubmit(e) {
         e.preventDefault()
-        console.log({
-            email: email,
-            password: password
-        });  
+        
+        if (email && password) {
+            const user = users.find(u => u.email === email && u.password === password)
+            if (user) {
+                //usuário encontrado, faz redirecte para o dashboard
+                navigate("/dashboard")
+                login(user)
+            } else {
+                setError("Email ou senha incorretos")
+            }
+        }
     }
 
   return (
@@ -39,6 +60,7 @@ export const Login = () => {
                     />
                 </div>
                 <button>Entrar</button>
+                {error && <p style={{ color: "#EF4444" }}>{error}</p> }
                 <a href="#">Esqueci minha senha</a>
             </form>
         </div>
