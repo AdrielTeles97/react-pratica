@@ -1,0 +1,8 @@
+.sidebar {
+    grid-area: sidebar;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    border-right: 1px solid #6e6e6e79;
+    height: 100vh;
+}

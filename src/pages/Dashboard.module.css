@@ -1,0 +1,13 @@
+.dashboard {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    grid-template-rows: 64px 1fr;
+    grid-template-areas: 
+    "sidebar header"
+    "sidebar content";
+}
+
+.content {
+    grid-area: content;
+    padding: 1rem;
+}

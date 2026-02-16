@@ -1,11 +1,16 @@
 import { Header } from "../components/Header"
-
+import { Sidebar } from "../components/Sidebar"
+import styles from "./Dashboard.module.css"
 
 export const Dashboard = () => {
   return (
-    <section>
+    <div className={styles.dashboard}>
         <Header />
-        <h1>Dashboard aqui</h1>
-    </section>
+        <Sidebar />
+        <main className={styles.content}>
+            <h1>Conteúdo principal aqui</h1>
+        </main>
+        
+    </div>
   )
 }
