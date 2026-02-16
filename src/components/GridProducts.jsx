@@ -38,7 +38,7 @@ export const GridProducts = () => {
                     />
                     <h3>{product.title}</h3>
                     <span>R$ {product.price.toFixed(2)}</span>
-                    <Link to={`./produto/${product.id}`}>Ver detalhes</Link>
+                    <Link className={styles.link} to={`./produto/${product.id}`}>Ver detalhes</Link>
                 </div>
             ))}    
         </div>

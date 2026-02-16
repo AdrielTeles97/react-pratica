@@ -47,6 +47,25 @@
     margin-bottom: 2rem;
 }
 
+.gridProducts .link {
+    padding: 0.6rem;
+    background: var(--primary-color);
+    border: 1px solid transparent;
+    border-radius: 4px;
+    color: var(--text-primary);
+    margin: 1rem auto;
+    cursor: pointer;
+    font-size: 0.87rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.gridProducts .link:hover {
+    opacity: 95%;
+}
+
+
+
 /*tablet*/ 
 @media (max-width: 1024px) {
     .gridProducts {
