@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import styles from './Grid.module.css'
+import { Link } from 'react-router-dom'
 
 export const GridProducts = () => {
     const [produtos, setProdutos] = useState(null)
@@ -24,6 +25,7 @@ export const GridProducts = () => {
         getProducts()
     }, [])
 
+
     if (!produtos) return null
 
     return (
@@ -36,10 +38,9 @@ export const GridProducts = () => {
                     />
                     <h3>{product.title}</h3>
                     <span>R$ {product.price.toFixed(2)}</span>
-                    <button>Ver detalhes</button>
+                    <Link to={`./produto/${product.id}`}>Ver detalhes</Link>
                 </div>
-            ))}
-            
+            ))}    
         </div>
     )
 }
