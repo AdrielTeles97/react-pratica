@@ -11,3 +11,18 @@
     grid-area: content;
     padding: 1rem;
 }
+
+/*Mobile - sidebar some*/
+@media (max-width: 768px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+                "header"
+                "content";
+    }
+
+}
+
+
+
+

@@ -6,3 +6,20 @@
     border-right: 1px solid #6e6e6e79;
     height: 100vh;
 }
+
+@media (max-width: 768px) { 
+    .sidebar {
+        display: none;
+    }
+}
+
+/*Tablet - reduzir sidebar*/
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 120px;
+    }
+
+    .sidebar h2 {
+        font-size: 12px;
+    }
+}
