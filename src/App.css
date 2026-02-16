@@ -1,6 +1,12 @@
 /*import fonts*/
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+/*reset css simples*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
 
 :root {
     /*Cores*/
@@ -31,4 +37,59 @@ html, body {
     background-color: var(--background-principal);
     color: var(--text-primary);
     font-weight: var(--font-weight-regular);
+}
+
+h1 {
+    font-weight: var(--font-weight-regular);
+    margin-bottom: var(--spacing-sm);
+    font-size: 2rem;
+    color: var(--text-secondary);
+}
+
+label {
+    color: var(--text-primary);
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+input {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.25rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    outline: 0;
+    background: var(--background-principal);
+    color: var(--text-secondary);
+}
+
+input:focus {
+    border: 1px solid #3B82F6;
+}
+
+
+button {
+    width: 100%;
+    padding: 0.6rem;
+    background: var(--primary-color);
+    outline: 0;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    color: var(--text-primary);
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    font-size: 0.87rem;
+    text-transform: uppercase;
+}
+
+button:hover {
+    opacity: 90%;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.87rem;
 }
